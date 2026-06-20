@@ -1,0 +1,9 @@
+backend/venv/
+venv/
+.env
+__pycache__/
+*.pyc
+*.log
+
+backend/test_*.py
+backend/list_models.py
